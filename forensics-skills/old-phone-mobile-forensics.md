@@ -39,7 +39,11 @@ flowchart LR
 2. **Extract.**
    - iPhone: make a local backup with `idevicebackup2`.
    - Android: enable USB debugging and pull what `adb` can reach. A full file-system extraction needs root, so note what you could and couldn't get.
-3. **Hash** the extraction with `sha256sum`. Record it.
+3. **Hash** the extraction. It's a folder, not one file, so build a manifest of every file and store it outside the folder:
+   ```bash
+   cd phone-extraction && find . -type f -print0 | sort -z | xargs -0 sha256sum > ../phone-extraction.sha256 && cd ..
+   ```
+   To re-check later: `cd phone-extraction && sha256sum -c ../phone-extraction.sha256`.
 4. **Parse** with iLEAPP or ALEAPP. Open the HTML report.
 5. **Verify** against your answer key. What showed up? What was missing? Did the deleted photo survive?
 6. **Report.** One page: device, method, hash, findings, gaps.

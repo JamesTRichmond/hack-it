@@ -19,10 +19,11 @@ Your own panel.
 - The part number from the label on the panel's back
 
 ### Steps
-1. Remove the panel. Read the part number off its back label.
-2. Look up its connector type (LVDS or eDP) and resolution.
-3. Buy a controller board listed for that exact part number.
-4. Connect the panel cable, then the 12V power adapter, then HDMI.
+1. Shut down, unplug the charger, and disconnect or remove the battery. Follow the model's service manual. A live connector can short and kill the panel.
+2. Remove the panel. Read the part number off its back label.
+3. Look up its connector type (LVDS or eDP) and resolution.
+4. Buy a controller board listed for that exact part number.
+5. Connect the panel cable, then the 12V power adapter, then HDMI.
 
 ### Failure modes
 - **Wrong board.** LVDS and eDP aren't interchangeable. The part number decides.
