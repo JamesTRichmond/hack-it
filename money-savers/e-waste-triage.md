@@ -1,7 +1,7 @@
 # E-waste triage
 
 **Goal pillar:** Money savers (hub that routes into the other pillars)  
-**Status:** triage done, pages written, all builds still todo  
+**Status:** triage done, completion steps live on each project page, builds still todo  
 **Source:** esc8pe.reality "old gear" carousel (7 claims), fact-checked Nov 10, 2026
 
 ## One-line purpose
@@ -32,10 +32,26 @@ All 7 claims are technically true. The post leaves out the caveats that can bric
 
 ## Order of attack
 
-1. Laptop (#4): highest skill return, $0.
-2. Phone (#7): $0, direct forensics-degree tie-in.
-3. Router (#1): only if its model is on the OpenWrt hardware table.
-4. The rest as parts show up.
+The click-by-click sequence, including Pi-hole, UniFi, and the lab VLAN these builds depend on, is [HOW-TO-FINISH.md](../HOW-TO-FINISH.md). Short version:
+
+1. Laptop (#4), role C (image the disk) before any wipe.
+2. Phone (#7).
+3. Router (#1) only if the OpenWrt hardware table says yes, and only after the lab VLAN pass test.
+4. The rest as parts show up. The DVD drive stays skipped.
+
+## How this hub is finished
+
+Fill the table. That is the only work on this page.
+
+| Item | Do you have it? | Model or part number |
+| --- | --- | --- |
+| Laptop | | |
+| Phone | | |
+| Router | | |
+| ATX supply | | |
+| USB webcam | | |
+| Intact laptop panel | | |
 
 ## Personal notes / photos
-(Which of these you actually have, models and part numbers.)
+
+Photos of labels are useful. Crop serial numbers and WAN MACs you do not want published.
