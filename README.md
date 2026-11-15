@@ -2,6 +2,10 @@
 
 Hack IT: homelab security, forensics/pentest skills, and money-saving resources index.
 
+## Finish order
+
+[How to finish each project](HOW-TO-FINISH.md) is the sequence. Later projects assume earlier pass tests succeeded.
+
 ## Four pillars
 - [Money savers](money-savers/)
 - [Homelab hardening](homelab-hardening/)
